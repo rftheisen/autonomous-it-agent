@@ -48,8 +48,8 @@ An intelligent IT helpdesk assistant powered by Mistral 7B, featuring autonomous
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/it-helpdesk-bot.git
-   cd it-helpdesk-bot
+   git clone https://github.com/rftheisen/autonomous-it-agent.git
+   cd autonomous-it-agent
    ```
 
 2. **Install Python dependencies**
